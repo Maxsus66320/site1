@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Макет сайта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-blur"></div>
+
+<div class="frame">
+
+    <aside class="sidebar">
+        <ul>
+            <li class="btn" onclick="loadPage('main')">Главная</li>
+
+            <li class="dropdown" id="essayBtn">
+                Эссе
+                <ul class="submenu" id="essayMenu">
+                    <li class="btn" onclick="loadPage('essay1')">Эссе 1</li>
+                    <li class="btn" onclick="loadPage('essay2')">Эссе 2</li>
+                    <li class="btn" onclick="loadPage('essay3')">Эссе 3</li>
+                </ul>
+            </li>
+
+            <li class="btn" onclick="loadFormulaPage()">Формула жизни</li>
+            <li class="btn" onclick="loadMap()">Карта</li>
+            <li class="btn" onclick="loadPage('game')">Игра</li>
+        </ul>
+    </aside>
+
+    <main class="content" id="contentWindow">
+         <h2>Главная</h2>
+            <p>Добро пожаловать на сайт!</p>
+            <p>Выберите раздел в меню слева.</p>
+    </main>
+
+</div>
+
+<script src="https://api-maps.yandex.ru/2.1/?apikey=7240ea03-95e6-44f3-a9c4-e4b336df23ec&lang=ru_RU"></script>
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="formula.js"></script>
+
+</body>
+</html>
